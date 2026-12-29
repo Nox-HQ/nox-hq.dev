@@ -68,7 +68,7 @@ without a SaaS.
 
 [`nox-hq/nox-remediate-action@v1`](https://github.com/Nox-HQ/nox-remediate-action)
 is a composite action that wraps `nox scan` + `nox fix` and opens a
-remediation PR. Drop it into your repo and you get Dependabot-style
+remediation PR. Drop it into your repo and you get update
 automation — repository-local, no SaaS:
 
 ```yaml

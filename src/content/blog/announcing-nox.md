@@ -23,7 +23,7 @@ Nox is an open-source, language-agnostic security scanner with first-class AI
 application security. Single binary. Apache 2.0. No SaaS. No telemetry. Source
 code never leaves the build host.
 
-It catches what other scanners miss:
+It checks for:
 
 - **Prompt injection** at the call site — `AI-PI-*` rules across Python, Go, TypeScript
 - **Embedding leakage** when secrets / PII land in vector stores — OWASP LLM06
@@ -89,7 +89,7 @@ Give your AI agent secure, read-only access to scan results:
 
 Read-only tools, workspace allowlisting, output size limits, sandboxed
 execution. Drop-in for Claude Desktop, Cursor, Continue, or any MCP-aware
-host. No competitor has an agent surface.
+host.
 
 ## Try it
 

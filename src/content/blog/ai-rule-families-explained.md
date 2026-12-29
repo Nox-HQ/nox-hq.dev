@@ -1,6 +1,6 @@
 ---
 title: "Inside Nox: the four AI rule families that matter for LLM apps"
-description: "AI-PI, AI-EMB, AI-AGENT, MCP-* — what they catch, why every other scanner misses them, and how the AIBOM ties it all together."
+description: "AI-PI, AI-EMB, AI-AGENT, MCP-* — what they catch, why they need rules of their own, and how the AIBOM ties it all together."
 publishedAt: 2026-05-05
 author: nox-hq
 tags: [ai-security, mcp, llm, deep-dive]
@@ -37,9 +37,9 @@ await openai.chat.completions.create({
 });
 ```
 
-**Why generic SAST misses it.** Snyk Code, Semgrep, and CodeQL treat
-`chat.completions.create` as a black-box function call. They have no
-notion of "the user-message field is a prompt." Nox's rule is shaped
+**Why it needs its own rule.** To a general rule,
+`chat.completions.create` is a function call like any other: nothing
+says that the user-message field is a prompt. Nox's rule is shaped
 around the prompt structure: it knows that a system message is the
 isolation boundary, that delimiters reduce LLM01 risk, and that
 interpolation directly into `messages[].content` without isolation is

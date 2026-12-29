@@ -66,8 +66,7 @@ client.chat.completions.create(
 )
 ```
 
-Snyk and Semgrep treat the `chat.completions.create` call as inert HTTP.
-Nox understands the prompt structure.
+Nox reads the `chat.completions.create` call as a prompt, not as plain HTTP.
 
 ### AI-EMB-* — embedding leakage
 
